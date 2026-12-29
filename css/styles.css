@@ -103,7 +103,8 @@ section { padding-block: var(--espaco-secao); }
 
 /* ===== Hero ===== */
 .hero__grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
-.hero__texto h1 { font-size: clamp(2rem, 5vw, 3.4rem); }
+.hero__titulo { font-family: var(--fonte-titulo); font-weight: 500; color: var(--cor-escura); line-height: 1.15; font-size: clamp(2rem, 5vw, 3.4rem); overflow-wrap: break-word; }
+h1.eyebrow { font-weight: 400; line-height: 1.7; }
 .hero__lead { font-weight: 600; color: var(--cor-escura); margin-bottom: .5rem; }
 .hero__lista { margin-bottom: 1.2rem; }
 .hero__lista li { position: relative; padding-left: 1.4rem; }
