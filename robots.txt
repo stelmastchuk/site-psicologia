@@ -1,0 +1,5 @@
+# Site aberto para buscadores e agentes de IA
+User-agent: *
+Allow: /
+
+Sitemap: https://psicologagiovanalopes.com.br/sitemap.xml
